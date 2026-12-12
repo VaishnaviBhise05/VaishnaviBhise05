@@ -32,10 +32,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VaishnaviBhise05&label=PROFILE%20VIEWS&color=088395&style=for-the-badge" />
-</p>
-
 ---
 
 <!-- ABOUT ME -->
@@ -293,26 +289,6 @@
 
 <p align="center">
   <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBhise05&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<!-- GITHUB TROPHIES -->
-
-<h2>🏅 GitHub Trophies</h2>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VaishnaviBhise05&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
-</p>
-
----
-
-<!-- CONTRIBUTION GRAPH -->
-
-<h2>📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBhise05&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 ---
