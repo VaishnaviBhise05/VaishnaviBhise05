@@ -124,108 +124,200 @@
 ---
 
 <!-- PROJECTS -->
-<h2>🚀 Featured Projects</h2>
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  Explore my work in Artificial Intelligence, Generative AI,
-  Data Science, IoT and Sustainable Technology.
+  <i>Building practical solutions through AI, software and sustainable technology.</i>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ Microgrid Energy Monitoring System</h3>
-      <p>
-        Renewable energy monitoring solution designed to track
-        microgrid parameters and support efficient energy management.
-      </p>
-      <p><b>Technologies:</b> Python, ESP32, FastAPI, Firebase, Streamlit</p>
-      <a href="https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
+<br/>
 
-    <td width="50%" valign="top">
-      <h3>📚 Sahayak — AI Teaching Assistant</h3>
-      <p>
-        Generative AI-based educational project focused on
-        personalized learning and educational assistance.
-      </p>
-      <p><b>Technologies:</b> Gemini API, Firebase, Generative AI</p>
-      <a href="https://github.com/VaishnaviBhise05/sahayak">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-088395?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-      <h3>♻️ SmartWaste Connect</h3>
-      <p>
-        A web application focused on smart waste management
-        and connecting users with waste management solutions.
-      </p>
-      <p><b>Technologies:</b> Web Development, JavaScript, TypeScript</p>
-      <a href="https://github.com/VaishnaviBhise05/SmartWasteConnectWebApp">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-      <a href="https://smart-waste-connect-web-app.vercel.app">
-        <img src="https://img.shields.io/badge/LIVE_DEMO-37B7C3?style=for-the-badge&logo=vercel&logoColor=white" />
-      </a>
-    </td>
-
-    <td width="50%" valign="top">
-      <h3>🔋 Solar EV Charging Station</h3>
-      <p>
-        Solar-powered EV charging solution exploring IoT monitoring,
-        mobile app control and renewable energy.
-      </p>
-      <p><b>Technologies:</b> ESP32, Arduino, Firebase, IoT</p>
-      <a href="https://github.com/VaishnaviBhise05/Solar-EV-Charging-Station">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-088395?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ Fraud Guard AI</h3>
-      <p>
-        AI-based fraud detection project focused on identifying
-        suspicious patterns and supporting fraud prevention.
-      </p>
-      <p><b>Technologies:</b> Python, AI/ML, Supabase</p>
-      <a href="https://github.com/VaishnaviBhise05/fraud-guard-ai">
-        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-
-    <td width="50%" valign="top">
-      <h3>⚙️ MLOps Project</h3>
-      <p>
-        Machine Learning workflow with experiment tracking,
-        model development and API deployment.
-      </p>
-      <p><b>Technologies:</b> Python, DVC, Random Forest, FastAPI, Docker</p>
-    </td>
-  </tr>
+<!-- PROJECT 01 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>⚡</h1>
+  <h3 style="color:#37B7C3">01 / ENERGY</h3>
+  <p><b>Renewable Energy & IoT</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>Microgrid Energy Monitoring System</h3>
+  <p>
+    A renewable energy monitoring solution that tracks microgrid
+    parameters using connected hardware and a real-time dashboard.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square"/>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</td>
+</tr>
 </table>
 
-<h3>📌 Other Projects</h3>
+<br/>
 
-<ul>
-  <li>📈 Stock Market Prediction</li>
-  <li>🌿 Plant Disease Prediction</li>
-  <li>🎙️ Speech-to-Text Application</li>
-  <li>🔊 Text-to-Speech Application</li>
-  <li>🤖 Other AI and Machine Learning applications</li>
-</ul>
+<!-- PROJECT 02 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>📚</h1>
+  <h3 style="color:#37B7C3">02 / GENERATIVE AI</h3>
+  <p><b>AI-Powered Education</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>Sahayak — AI Teaching Assistant</h3>
+  <p>
+    A Generative AI-powered educational application designed to
+    support personalized learning and assist teachers with
+    educational content.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Generative_AI-088395?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05/sahayak">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PROJECT 03 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>♻️</h1>
+  <h3 style="color:#37B7C3">03 / SUSTAINABILITY</h3>
+  <p><b>Smart Waste Management</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>SmartWaste Connect</h3>
+  <p>
+    A web-based smart waste management application focused on
+    connecting users with waste management solutions.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Web_Development-088395?style=flat-square"/>
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05/SmartWasteConnectWebApp">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://smart-waste-connect-web-app.vercel.app">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-088395?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PROJECT 04 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>🔋</h1>
+  <h3 style="color:#37B7C3">04 / CLEAN ENERGY</h3>
+  <p><b>Electric Mobility</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>Wireless Solar EV Charging Station</h3>
+  <p>
+    A solar-powered EV charging project exploring wireless charging,
+    embedded systems and connected monitoring.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
+    <img src="https://img.shields.io/badge/IoT-088395?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05/Solar-EV-Charging-Station">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PROJECT 05 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>🛡️</h1>
+  <h3 style="color:#37B7C3">05 / ARTIFICIAL INTELLIGENCE</h3>
+  <p><b>Fraud Detection</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>Fraud Guard AI</h3>
+  <p>
+    An AI-based fraud detection project focused on identifying
+    suspicious patterns and supporting fraud prevention.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/AI_ML-088395?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05/fraud-guard-ai">
+    <img src="https://img.shields.io/badge/VIEW_SOURCE-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PROJECT 06 -->
+<table width="100%" border="0" cellspacing="0" cellpadding="15">
+<tr>
+<td width="35%" valign="middle" align="center" bgcolor="#071952">
+  <h1>⚙️</h1>
+  <h3 style="color:#37B7C3">06 / MLOPS</h3>
+  <p><b>Machine Learning Engineering</b></p>
+</td>
+<td width="65%" valign="middle">
+  <h3>MLOps — Machine Learning Pipeline</h3>
+  <p>
+    A machine learning workflow involving model development,
+    experiment versioning and API-based deployment.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square&logo=dvc&logoColor=white"/>
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  </p>
+  <a href="https://github.com/VaishnaviBhise05?tab=repositories">
+    <img src="https://img.shields.io/badge/FIND_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</td>
+</tr>
+</table>
+
+<br/>
 
 <p align="center">
   <a href="https://github.com/VaishnaviBhise05?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-071952?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-088395?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+
+<!-- =============== END FEATURED PROJECTS =============== -->
 
 ---
 
