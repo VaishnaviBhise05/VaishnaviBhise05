@@ -1,17 +1,13 @@
-<!-- ======================================================= -->
-<!--                 VAISHNAVI BHISE                         -->
-<!--              GITHUB PROFILE README                      -->
-<!-- ======================================================= -->
+<!-- ===================================================== -->
+<!-- VAISHNAVI BHISE | GITHUB PROFILE README               -->
+<!-- ===================================================== -->
 
 <!-- ANIMATED HEADER -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=071952,088395,37B7C3&height=230&section=header&text=VAISHNAVI%20BHISE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=58&descSize=16&animation=fadeIn"
-    width="100%"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=071952,088395,37B7C3&height=230&section=header&text=VAISHNAVI%20BHISE&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 </p>
 
-<!-- INTRODUCTION -->
+<!-- INTRO -->
 <h1 align="center">Hi, I'm Vaishnavi Bhise 👋</h1>
 
 <h3 align="center">
@@ -47,12 +43,12 @@
 
 <p>
   I enjoy exploring how AI can solve real-world problems through
-  Machine Learning, Generative AI, data analytics, and intelligent
+  Machine Learning, Generative AI, data analytics and intelligent
   application development.
 </p>
 
 <ul>
-  <li>🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.</li>
+  <li>🎓 B.Tech in Artificial Intelligence & Data Science (2024–2028).</li>
   <li>🤖 Interested in AI, Machine Learning, Deep Learning and LLMs.</li>
   <li>💡 Building practical technology-driven solutions.</li>
   <li>🔬 Interested in research, innovation and emerging technologies.</li>
@@ -61,7 +57,7 @@
 
 ---
 
-<!-- TECH STACK -->
+<!-- TECHNICAL SKILLS -->
 <h2>🛠️ Technical Skills</h2>
 
 <h3>💻 Programming Languages</h3>
@@ -93,7 +89,7 @@
 
 <h3>🧠 AI & Generative AI</h3>
 <p>
-  <img src="https://img.shields.io/badge/Machine_Learning-071952?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine_Learning-071952?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Generative_AI-088395?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LLMs-37B7C3?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
@@ -130,53 +126,105 @@
 <!-- PROJECTS -->
 <h2>🚀 Featured Projects</h2>
 
-<h3>⚡ Microgrid Energy Monitoring System</h3>
-<p>
-  An energy monitoring solution designed to monitor microgrid
-  parameters and support efficient renewable energy management.
+<p align="center">
+  Explore my work in Artificial Intelligence, Generative AI,
+  Data Science, IoT and Sustainable Technology.
 </p>
-<p>
-  <b>Technologies:</b> Python, ESP32, FastAPI, Firebase, Streamlit
-</p>
-<p>
-  <a href="https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-">
-    <img src="https://img.shields.io/badge/View_Project-071952?style=for-the-badge&logo=github&logoColor=white" />
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Microgrid Energy Monitoring System</h3>
+      <p>
+        Renewable energy monitoring solution designed to track
+        microgrid parameters and support efficient energy management.
+      </p>
+      <p><b>Technologies:</b> Python, ESP32, FastAPI, Firebase, Streamlit</p>
+      <a href="https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>📚 Sahayak — AI Teaching Assistant</h3>
+      <p>
+        Generative AI-based educational project focused on
+        personalized learning and educational assistance.
+      </p>
+      <p><b>Technologies:</b> Gemini API, Firebase, Generative AI</p>
+      <a href="https://github.com/VaishnaviBhise05/sahayak">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-088395?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>♻️ SmartWaste Connect</h3>
+      <p>
+        A web application focused on smart waste management
+        and connecting users with waste management solutions.
+      </p>
+      <p><b>Technologies:</b> Web Development, JavaScript, TypeScript</p>
+      <a href="https://github.com/VaishnaviBhise05/SmartWasteConnectWebApp">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+      <a href="https://smart-waste-connect-web-app.vercel.app">
+        <img src="https://img.shields.io/badge/LIVE_DEMO-37B7C3?style=for-the-badge&logo=vercel&logoColor=white" />
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>🔋 Solar EV Charging Station</h3>
+      <p>
+        Solar-powered EV charging solution exploring IoT monitoring,
+        mobile app control and renewable energy.
+      </p>
+      <p><b>Technologies:</b> ESP32, Arduino, Firebase, IoT</p>
+      <a href="https://github.com/VaishnaviBhise05/Solar-EV-Charging-Station">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-088395?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ Fraud Guard AI</h3>
+      <p>
+        AI-based fraud detection project focused on identifying
+        suspicious patterns and supporting fraud prevention.
+      </p>
+      <p><b>Technologies:</b> Python, AI/ML, Supabase</p>
+      <a href="https://github.com/VaishnaviBhise05/fraud-guard-ai">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-071952?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>⚙️ MLOps Project</h3>
+      <p>
+        Machine Learning workflow with experiment tracking,
+        model development and API deployment.
+      </p>
+      <p><b>Technologies:</b> Python, DVC, Random Forest, FastAPI, Docker</p>
+    </td>
+  </tr>
+</table>
+
+<h3>📌 Other Projects</h3>
+
+<ul>
+  <li>📈 Stock Market Prediction</li>
+  <li>🌿 Plant Disease Prediction</li>
+  <li>🎙️ Speech-to-Text Application</li>
+  <li>🔊 Text-to-Speech Application</li>
+  <li>🤖 Other AI and Machine Learning applications</li>
+</ul>
+
+<p align="center">
+  <a href="https://github.com/VaishnaviBhise05?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-071952?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<h3>🛡️ Fraud Guard AI</h3>
-<p>
-  An AI-powered fraud detection project focused on identifying
-  suspicious patterns and supporting fraud prevention.
-</p>
-<p>
-  <b>Technologies:</b> Python, AI/ML, Supabase
-</p>
-<p>
-  <a href="https://github.com/VaishnaviBhise05/fraud-guard-ai">
-    <img src="https://img.shields.io/badge/View_Project-088395?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<h3>📚 Sahayak — Generative AI for Personalized Education</h3>
-<p>
-  A Generative AI-based educational framework designed to support
-  personalized learning and improve access to learning assistance.
-</p>
-<p>
-  <b>Technologies:</b> Generative AI, Gemini API, Firebase
-</p>
-
-<h3>🌱 Smart Waste Management</h3>
-<p>
-  A technology-driven project focused on improving waste management
-  through intelligent monitoring and sustainable practices.
-</p>
-
-<h3>🔋 Wireless Solar EV Charging Station</h3>
-<p>
-  An innovative renewable-energy project exploring wireless
-  electric vehicle charging using solar energy.
 </p>
 
 ---
@@ -224,14 +272,17 @@
     🥇 <b>1st Prize — Industrial Hackathon (January 2025)</b><br />
     Wireless Solar EV Charging Station project.
   </li>
+
   <li>
     🥇 <b>1st Prize — Ignite Startup Pitching</b><br />
     Microgrid Monitoring System.
   </li>
+
   <li>
     📄 <b>Research Publication — IJRAR (September 2025)</b><br />
     "Sahayak: A Generative AI Framework for Personalized Education Support."
   </li>
+
   <li>
     🎓 <b>IIT Bombay E-Cell Campus Ambassador</b>
   </li>
@@ -269,15 +320,16 @@
 
 <p align="center">
   <a href="mailto:vaishnavibhise1011@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-071952?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL_ME-071952?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/vaishnavi-bhise-26046131b">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-088395?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VaishnaviBhise05&label=PROFILE%20VIEWS&color=088395&style=flat-square" />
+  <a href="https://www.linkedin.com/in/vaishnavi-bhise-26046131b">
+    <img src="https://img.shields.io/badge/LINKEDIN-088395?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/VaishnaviBhise05">
+    <img src="https://img.shields.io/badge/GITHUB-37B7C3?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 <!-- FOOTER -->
@@ -286,8 +338,5 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=37B7C3,088395,071952&height=120&section=footer"
-    width="100%"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=37B7C3,088395,071952&height=120&section=footer" width="100%" />
 </p>
