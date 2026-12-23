@@ -36,57 +36,60 @@ I am interested in building practical technology solutions using Artificial Inte
 - 🌱 Continuously learning and exploring emerging technologies.
 
 ---
+## ⚡ Tech Stack
 
-## Technical Skills
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,r&theme=light" />
+### 🤖 AI, Machine Learning & Generative AI
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-8E75B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </p>
 
-### AI, Machine Learning & Generative AI
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep_Learning-243B53?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative_AI-088395?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-176B87?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-37B7C3?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+### 📊 Data Science & Analytics
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=excel" />
+  <img src="https://skillicons.dev/icons?i=powerbi" />
 </p>
 
-### Data Science & Analytics
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,r,js" />
 </p>
 
-### Web & Application Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,flutter&theme=light"/>
+### 🌐 Web & App Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,flutter" />
+  <img src="https://skillicons.dev/icons?i=fastapi,firebase" />
 </p>
 
-### Databases & Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase&theme=light"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+### 🗄️ Databases & Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 </p>
 
-### Development Tools & Platforms
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma&theme=light"/>
+### 🚀 MLOps, Cloud & Deployment
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
 </p>
 
+### 🛠️ Tools & Design
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+</p>
 ---
 
 ## Featured Projects
