@@ -1,322 +1,382 @@
 
-<!-- ===================================================== -->
-<!--                 VAISHNAVI BHISE                       -->
-<!--             GITHUB PROFILE README                     -->
-<!-- ===================================================== -->
 
-<!-- HEADER -->
+\<!-- ========================================================= -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071952,50:088395,100:37B7C3&height=230&section=header&text=Vaishnavi%20Bhise&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Generative%20AI&descAlignY=60&descSize=18" width="100%" />
-</p>
+\<!--             VAISHNAVI BHISE | GITHUB README               -->
 
-<h1 align="center">Hey there! I'm Vaishnavi Bhise 👋</h1>
+\<!--                 PREMIUM AI ENGINEER                       -->
 
-<h3 align="center">
-  AI & Data Science Undergraduate | AI/ML Developer | Python Programmer
-</h3>
+\<!-- ========================================================= -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=37B7C3&center=true&vCenter=true&width=700&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+LLMs;Turning+Ideas+Into+Real+Projects;Passionate+About+Technology+%26+Innovation" />
-</p>
+\<!-- ANIMATED HEADER -->
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vaishnavi-bhise-26046131b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:vaishnavibhise1011@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/VaishnaviBhise05">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071952,35:088395,70:05BFDB,100:37B7C3&height=240&section=header&text=VAISHNAVI%20BHISE&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20GENERATIVE%20AI&descAlignY=61&descSize=14&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:071952,35:088395,70:05BFDB,100:37B7C3\&height=240\&section=header\&text=VAISHNAVI%20BHISE\&fontSize=52\&fontColor=ffffff\&fontAlignY=38\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20GENERATIVE%20AI\&descAlignY=61\&descSize=14\&animation=fadeIn)" width="100%" /> \</p>
 
----
+\<h1 align="center">Hi, I'm Vaishnavi Bhise 👋\</h1>
 
-<!-- ABOUT ME -->
+\<h3 align="center">
+&#x20; AI & Data Science Undergraduate | AI/ML Developer | GenAI Enthusiast
+\</h3>
 
-<h2>✨ About Me</h2>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=1000&color=05BFDB&center=true&vCenter=true&width=800&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%26+Generative+AI;Turning+Real-World+Problems+Into+Solutions;Learning+%7C+Building+%7C+Researching+%7C+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&duration=2500\&pause=1000\&color=05BFDB\&center=true\&vCenter=true\&width=800\&lines=Building+Intelligent+AI+Applications;Exploring+LLMs+%26+Generative+AI;Turning+Real-World+Problems+Into+Solutions;Learning+%7C+Building+%7C+Researching+%7C+Innovating)" />
+\</p>
 
-<p>
-  I am a B.Tech Artificial Intelligence and Data Science undergraduate at
-  <b>Sanjivani University, India</b>. I am passionate about developing
-  intelligent applications and solving real-world problems using
-  Artificial Intelligence, Machine Learning and Generative AI.
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/VaishnaviBhise05](https://github.com/VaishnaviBhise05)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-071952?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-071952?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/vaishnavi-bhise-26046131b](https://www.linkedin.com/in/vaishnavi-bhise-26046131b)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:vaishnavibhise1011\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-05BFDB?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-05BFDB?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science (2024–2028)
-- 🤖 Interested in AI, Machine Learning, GenAI and LLMs
-- 💻 Experience in Python, Data Science and software development
-- 🔬 Interested in research-driven projects and innovation
-- 🏆 First-prize winner in hackathon and startup pitching competitions
-- 📄 Published research paper on Generative AI in education
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=VaishnaviBhise05&label=PROFILE%20VIEWS&color=088395&style=flat-square](https://komarev.com/ghpvc/?username=VaishnaviBhise05\&label=PROFILE%20VIEWS\&color=088395\&style=flat-square)" />
+\</p>
 
 ---
 
-<!-- TECHNICAL SKILLS -->
+\<!-- ABOUT ME -->
 
-<h2>🧠 Technical Skills</h2>
+## ✨ About Me
 
-<p align="center">
-  <i>Explore my technical toolkit</i>
-</p>
+I'm a **B.Tech Artificial Intelligence and Data Science undergraduate at Sanjivani University, India**, passionate about building intelligent applications and exploring the potential of Artificial Intelligence.
 
-<details>
-  <summary><b>🐍 Programming Languages</b></summary>
-  <br />
-  <p>
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" />
-    <br /><br />
-    <img src="https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=sqlite&logoColor=white" />
-  </p>
-</details>
+I enjoy working at the intersection of Machine Learning, Generative AI, Data Science and software development, turning ideas into practical technology solutions.
 
-<details>
-  <summary><b>🤖 Artificial Intelligence & Machine Learning</b></summary>
-  <br />
-  <p>
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-    <br /><br />
-    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-    <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-    <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  </p>
-</details>
-
-<details>
-  <summary><b>🌐 Web Development</b></summary>
-  <br />
-  <p>
-    <img src="https://skillicons.dev/icons?i=html,css,js" />
-  </p>
-</details>
-
-<details>
-  <summary><b>🗄️ Databases</b></summary>
-  <br />
-  <p>
-    <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql" />
-  </p>
-</details>
-
-<details>
-  <summary><b>⚙️ Developer Tools</b></summary>
-  <br />
-  <p>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" />
-  </p>
-</details>
-
-<details>
-  <summary><b>🧩 Software Engineering & Methodologies</b></summary>
-  <br />
-
-  - Object-Oriented Programming (OOP)
-  - Problem Solving
-  - Debugging
-  - Agile Fundamentals
-  - Design Thinking
-  - DevOps Fundamentals
-
-</details>
+- 🎓 B.Tech Artificial Intelligence & Data Science (2024–2028)
+- 🤖 Interested in Artificial Intelligence, ML, GenAI and LLMs.
+- 🐍 Programming with Python, C, C++, Java and SQL.
+- 🔬 Interested in research-driven development and innovation.
+- 💡 Building projects that address real-world challenges.
+- 🏆 First-prize winner in an Industrial Hackathon and Startup Pitching competition.
+- 📄 Published research paper on Generative AI in personalized education.
+- 🌱 Continuously learning, experimenting and building.
 
 ---
 
-<!-- FEATURED PROJECTS -->
+\<!-- TECH STACK -->
 
-<h2>🚀 Featured Projects</h2>
+## 🧠 Technical Arsenal
 
-<p align="center">
-  <i>Building technology that solves real-world problems</i>
-</p>
+\<p align="center">
+&#x20; \<i>Technologies, frameworks and tools I work with\</i>
+\</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ Microgrid Energy Monitoring System</h3>
-      <p>
-        A real-time energy monitoring dashboard to monitor voltage,
-        current, power consumption and IoT sensor data for energy management.
-      </p>
-      <p>
-        <b>Technologies:</b><br />
-        HTML · CSS · JavaScript · IoT · Firebase
-      </p>
-      <a href="https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-">
-        <img src="https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Fraud Guard AI</h3>
-      <p>
-        An AI-based fraud detection application designed to support
-        transaction risk identification.
-      </p>
-      <p>
-        <b>Technologies:</b><br />
-        Machine Learning · Web Technologies
-      </p>
-      <a href="https://github.com/VaishnaviBhise05/fraud-guard-ai">
-        <img src="https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge&logo=github&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>♻️ Smart Waste Management</h3>
-      <p>
-        A solution supporting efficient waste tracking, segregation
-        and sustainable waste handling.
-      </p>
-      <p>
-        <b>Technologies:</b><br />
-        Python · Machine Learning · Web Technologies
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 Sahayak</h3>
-      <p>
-        A Generative AI framework for personalized education support,
-        also the subject of my published research paper.
-      </p>
-      <p>
-        <b>Focus:</b><br />
-        Generative AI · Personalized Education · Research
-      </p>
-    </td>
-  </tr>
-</table>
+### 💻 Programming Languages
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,js,r&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,java,js,r\&theme=dark)" />
+\</p>
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\</p>
+
+### 🤖 AI, Machine Learning & Data Science
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/LLMs-05BFDB?style=for-the-badge](https://img.shields.io/badge/LLMs-05BFDB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Prompt_Engineering-088395?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-088395?style=for-the-badge)"/> \</p>
+
+### 🌐 Web & Application Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,flutter,fastapi&theme=dark](https://skillicons.dev/icons?i=html,css,js,flutter,fastapi\&theme=dark)" />
+\</p>
+
+### 🗄️ Databases & Backend Technologies
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase\&theme=dark)" />
+\</p>
+
+### ☁️ Tools, Platforms & DevOps
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker,figma\&theme=dark)" />
+\</p>
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>
+\</p>
+
+### 🧩 Core Concepts
+
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis
+- Machine Learning Fundamentals
+- Prompt Engineering
+- API Development
+- Problem Solving & Debugging
+- Design Thinking
+- DevOps Fundamentals
 
 ---
 
-<!-- PROFESSIONAL EXPERIENCE -->
+\<!-- FEATURED PROJECTS -->
 
-<h2>💼 Professional Experience</h2>
+## 🚀 Featured Projects
 
-<details open>
-  <summary>
-    <b>🤖 LLM Post Intern | Ethara.ai</b>
-    — January 2026 to April 2026
-  </summary>
-  <br />
+\<p align="center">
+&#x20; \<i>Building practical solutions through AI, software and innovation.\</i>
+\</p>
 
-  - Supported development of LLM-powered applications and Generative AI features.
-  - Worked on prompt engineering and AI feature testing.
-  - Evaluated application functionality and AI-assisted workflows.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-</details>
+### ⚡ Microgrid Energy Monitoring System
 
-<br />
+A renewable energy monitoring solution designed to monitor microgrid parameters and support efficient energy management through IoT-based monitoring and visualization.
 
-<details>
-  <summary>
-    <b>📊 Data Science Intern | Unified Mentor</b>
-    — May 2025 to August 2025
-  </summary>
-  <br />
+**Key technologies**
 
-  - Performed data cleaning, preprocessing and exploratory data analysis.
-  - Developed Python-based analysis and visualization workflows.
-  - Worked with datasets to extract meaningful insights.
+- ESP32 & IoT
+- Python
+- FastAPI
+- Firebase
+- Streamlit
 
-</details>
+\<a href="[https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-](https://github.com/VaishnaviBhise05/Microgrid-Energy-Monitor-)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🛡️ Fraud Guard AI
+
+An AI-focused fraud detection project designed to support transaction risk identification and improve awareness of potentially suspicious activity.
+
+**Key technologies**
+
+- AI / Machine Learning
+- Supabase
+- Application Development
+
+\<a href="[https://github.com/VaishnaviBhise05/fraud-guard-ai](https://github.com/VaishnaviBhise05/fraud-guard-ai)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-088395?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+### ♻️ Smart Waste Management
+
+A sustainability-focused project exploring technology-assisted waste management, segregation and smarter waste-handling processes.
+
+**Focus areas**
+
+- Python
+- Machine Learning
+- Web Technologies
+- Environmental Sustainability
+
+\</td>
+\<td width="50%" valign="top">
+
+### 📚 Sahayak – Generative AI for Education
+
+A Generative AI framework focused on personalized educational assistance and supporting more adaptive learning experiences.
+
+**Key technologies**
+
+- Generative AI
+- Gemini API
+- Firebase
+- Personalized Education
+
+**Research:** Subject of my published IJRAR research paper.
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+### ☀️ Wireless Solar EV Charging Station
+
+An innovation project focused on wireless solar-powered EV charging and sustainable transportation.
+
+🏆 First Prize – Industrial Hackathon, January 2025.
+
+**Focus areas**
+
+- Renewable Energy
+- Solar Technology
+- Electric Mobility
+- Sustainable Innovation
+
+\</td>
+\<td width="50%" valign="top">
+
+### 📈 Additional Development Projects
+
+Other areas of development and experimentation include:
+
+- MLOps with DVC, Random Forest and FastAPI
+- Stock Market Prediction
+- Plant Disease Prediction
+- Speech-to-Text
+- Text-to-Speech
+- AI-powered applications
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<!-- ACHIEVEMENTS -->
+\<!-- EXPERIENCE -->
 
-<h2>🏆 Achievements & Recognition</h2>
+## 💼 Professional Experience
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h1>🥇</h1>
-      <b>Industrial Hackathon</b>
-      <br />
-      First Prize
-      <br />
-      <sub>Wireless Solar EV Charging Station</sub>
-    </td>
-    <td align="center" width="33%">
-      <h1>🏆</h1>
-      <b>Ignite Startup Pitch</b>
-      <br />
-      First Prize
-      <br />
-      <sub>Microgrid Monitoring System</sub>
-    </td>
-    <td align="center" width="33%">
-      <h1>📄</h1>
-      <b>Research Publication</b>
-      <br />
-      IJRAR
-      <br />
-      <sub>September 2025</sub>
-    </td>
-  </tr>
-</table>
+### 🤖 LLM Post Intern | Ethara.ai
+
+**January 2026 – April 2026 | Remote**
+
+- Supported the development of LLM-powered applications.
+- Explored prompt engineering and Generative AI workflows.
+- Assisted with testing and evaluating AI-powered features.
+- Worked on improving application functionality and AI-assisted experiences.
+
+### 📊 Data Science Intern | Unified Mentor
+
+**May 2025 – August 2025 | Remote**
+
+- Worked with datasets using Python.
+- Performed data cleaning and preprocessing.
+- Conducted exploratory data analysis.
+- Developed data analysis and visualization workflows.
+- Prepared analytical reports and extracted meaningful insights.
 
 ---
 
-<!-- CERTIFICATIONS -->
+\<!-- RESEARCH -->
 
-<h2>📜 Certifications</h2>
+## 🔬 Research & Publications
 
-<details>
-  <summary><b>View My Certifications</b></summary>
-  <br />
+### Sahayak: A Generative AI Framework for Personalized Education Support
 
-  - MongoDB Basics Certification
-  - IBM — Introduction to Python
-  - IBM — Data Visualization
-  - IBM — DevOps Agile & Design Thinking
-  - Nasscom — Generative AI Fluency
-  - India AI Mission — LLM for Young Developers
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Publication-IJRAR-088395?style=for-the-badge](https://img.shields.io/badge/Publication-IJRAR-088395?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/September-2025-071952?style=for-the-badge](https://img.shields.io/badge/September-2025-071952?style=for-the-badge)"/>
+\</p>
 
-</details>
+Research focused on exploring Generative AI for personalized education support and the potential of AI-driven approaches to improve learning experiences.
+
+**Research area:** Generative AI | Personalized Learning | Educational Technology
 
 ---
 
-<!-- GITHUB STATISTICS -->
+\<!-- ACHIEVEMENTS -->
 
-<h2>📊 GitHub Analytics</h2>
+## 🏆 Achievements & Recognition
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VaishnaviBhise05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=VaishnaviBhise05&theme=tokyonight&hide_border=true" />
-</p>
+\<table>
+\<tr>
+\<td align="center" width="33%">
 
-<p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBhise05&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+# 🥇
+
+**Industrial Hackathon**
+
+First Prize
+
+\<sub>Wireless Solar EV Charging Station\</sub>
+
+\<sub>January 2025\</sub>
+
+\</td>
+\<td align="center" width="33%">
+
+# 🏆
+
+**Ignite Startup Pitching**
+
+First Prize
+
+\<sub>Microgrid Monitoring System\</sub>
+
+\</td>
+\<td align="center" width="33%">
+
+# 📄
+
+**Research Publication**
+
+IJRAR
+
+\<sub>Sahayak – Generative AI\</sub>
+
+\<sub>September 2025\</sub>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<!-- CONTACT -->
+\<!-- CERTIFICATIONS -->
 
-<h2 align="center">🤝 Let's Connect!</h2>
+## 📜 Certifications & Learning
 
-<p align="center">
-  I am always interested in collaborating on AI/ML projects,
-  exploring new technologies and connecting with developers.
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Basics-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Basics-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NPTEL-Learning%20Analytics%20Tools-00549F?style=for-the-badge](https://img.shields.io/badge/NPTEL-Learning%20Analytics%20Tools-00549F?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NASSCOM-Generative%20AI%20Fluency-088395?style=for-the-badge](https://img.shields.io/badge/NASSCOM-Generative%20AI%20Fluency-088395?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/India%20AI%20Mission-LLM%20for%20Young%20Developers-071952?style=for-the-badge](https://img.shields.io/badge/India%20AI%20Mission-LLM%20for%20Young%20Developers-071952?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/IIT%20Bombay-eYantra-FF6F00?style=for-the-badge](https://img.shields.io/badge/IIT%20Bombay-eYantra-FF6F00?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/IIT%20Bombay-Entrepreneurship%20Bootcamp-05BFDB?style=for-the-badge](https://img.shields.io/badge/IIT%20Bombay-Entrepreneurship%20Bootcamp-05BFDB?style=for-the-badge)"/>
+\</p>
 
-<p align="center">
-  <a href="mailto:vaishnavibhise1011@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/vaishnavi-bhise-26046131b">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+---
 
-<h3 align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</h3>
+\<!-- GITHUB ANALYTICS -->
 
-<!-- FOOTER -->
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071952,50:088395,100:37B7C3&height=120&section=footer" width="100%" />
-</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=VaishnaviBhise05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=VaishnaviBhise05\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)"/>   \<img height="170" src="[https://streak-stats.demolab.com?user=VaishnaviBhise05&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=VaishnaviBhise05\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+\<p align="center">   \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBhise05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBhise05\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/> \</p>
+
+---
+
+\<!-- CONTRIBUTION GRAPH -->
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBhise05&bg_color=0D1117&color=05BFDB&line=088395&point=37B7C3&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBhise05\&bg_color=0D1117\&color=05BFDB\&line=088395\&point=37B7C3\&area=true\&hide_border=true\&custom_title=My%20GitHub%20Contribution%20Activity)" width="100%"/>
+\</p>
+
+---
+
+\<!-- CONNECT -->
+
+## 🤝 Let's Connect & Collaborate
+
+I'm always interested in connecting with developers, researchers and innovators, exploring AI/ML opportunities and collaborating on meaningful technology projects.
+
+\<p align="center">   \<a href="mailto\:vaishnavibhise1011\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/vaishnavi-bhise-26046131b](https://www.linkedin.com/in/vaishnavi-bhise-26046131b)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/VaishnaviBhise05](https://github.com/VaishnaviBhise05)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
+\<p align="center">   \<b>Building. Learning. Innovating.\</b> \</p>
+
+\<p align="center">   \<i>Thanks for visiting my profile! ⭐\</i> \</p>
+
+\<!-- FOOTER -->
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071952,50:088395,100:37B7C3&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071952,50:088395,100:37B7C3\&height=120\&section=footer)" width="100%"/>
+\</p>
